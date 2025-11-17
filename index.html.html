@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Conecta Med — Links</title>
+  <style>
+    :root{
+      --bg:#eaf7f1;
+      --card:#ffffff;
+      --primary:#1f8f6b;
+      --muted:#6b6b6b;
+      --radius:16px;
+      --shadow: 0 8px 24px rgba(31,143,107,0.10);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,var(--bg),#f7fdf9);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:32px;
+    }
+    .container{
+      width:100%;
+      max-width:520px;
+      background:var(--card);
+      border-radius:calc(var(--radius) + 8px);
+      box-shadow:var(--shadow);
+      padding:28px;
+      text-align:center;
+    }
+    .avatar{
+      width:98px;height:98px;border-radius:22px;margin:0 auto 14px;
+      border:6px solid #fff;box-shadow:0 6px 18px rgba(31,143,107,0.08);
+      background:linear-gradient(135deg,var(--primary),#60b288);
+      display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:28px;
+    }
+    h1{margin:6px 0 4px;font-size:20px}
+    p.subtitle{margin:0 0 18px;color:var(--muted);font-size:13px}
+    .links{display:flex;flex-direction:column;gap:12px;margin-top:6px}
+    .btn{
+      display:flex;gap:12px;align-items:center;justify-content:center;padding:14px 18px;border-radius:12px;text-decoration:none;font-weight:600;border:1px solid rgba(15,15,15,0.03);
+      background:linear-gradient(180deg,#ffffff,#fbfffe);
+      box-shadow:0 6px 14px rgba(18,52,36,0.04);
+      color:var(--primary);
+      transition:transform .12s ease, box-shadow .12s ease;
+    }
+    .btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(31,143,107,0.10)}
+    .btn svg{width:20px;height:20px;flex:0 0 20px}
+    .footer{margin-top:16px;font-size:12px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="avatar">CM</div>
+    <h1>Conecta Med (Conecta SUS)</h1>
+    <p class="subtitle">Portal de recursos e gestão — links oficiais do projeto</p>
+
+    <nav class="links">
+      <a class="btn" href="https://docs.google.com/document/d/1BaYEzK72BblV8a__V2b0DaaksQZvo4jg/edit?usp=drive_link&ouid=115543599918964555085&rtpof=true&sd=true" target="_blank">
+        Documento do Projeto
+      </a>
+
+      <a class="btn" href="https://trello.com/b/c5Go4vYv/gest%C3%A3o-ods-sa%C3%BAde" target="_blank">
+        Quadro Trello — Gestão ODS
+      </a>
+
+      <a class="btn" href="https://youtu.be/5Qtbikr-TV0?si=k26v2ZfRvUMbTODJ" target="_blank">
+        Vídeo — Apresentação
+      </a>
+
+      <a class="btn" href="https://pacxzin.github.io/landingpage-conectasus" target="_blank">
+        Landing Page — ConectaSUS
+      </a>
+    </nav>
+
+    <div class="footer">Conecta Med</div>
+  </main>
+</body>
+</html>
